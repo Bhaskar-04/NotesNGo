@@ -12,6 +12,12 @@ node_modules/
 client/node_modules/
 server/node_modules/
 
+# Large assets
+server/Assets/*.mp4
+server/Assets/*.mov
+server/Assets/*.avi
+server/Output/*.mp3
+
 # Build output
 dist/
 dist-ssr/
